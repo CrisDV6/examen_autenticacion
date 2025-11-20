@@ -1,0 +1,6 @@
+# Ignorar archivos sensibles
+.env
+
+# Ignorar compilados de Python
+__pycache__/
+*.pyc
